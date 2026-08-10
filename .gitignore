@@ -1,7 +1,11 @@
+node_modules/
+dist/
+apps/web/dist/
+coverage/
 *.log
-*.aux
-*.user
-*.user.4.8-pre1
-*.properties~
-.official
-
+.DS_Store
+.env
+.env.*
+!.env.example
+.playwright-cli/
+output/playwright/
