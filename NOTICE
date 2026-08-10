@@ -1,0 +1,27 @@
+MJPancake Web
+Copyright (c) 2026 MJPancake Web contributors
+
+This project is an independent browser-oriented rewrite inspired by:
+
+  Pancake Mahjong / Libsaki
+  Copyright (c) 2017-2018 Rolevax
+  https://github.com/rolevax/mjpancake
+  https://github.com/rolevax/libsaki
+
+Libsaki is distributed under the MIT License. Its layered architecture,
+domain terminology, and public documentation were used as references.
+
+No character portraits, backgrounds, or audio from the upstream MJPancake
+client are included in this repository.
+
+Local-only third-party visual asset:
+
+  apps/web/public/assets/majsoul/tile-faces-atlas.png
+  Copied from the local extraction at:
+  E:/Project/雀魂牌谱/majsoul-local-mahjong/public/assets/majsoul/
+  SHA-256: 38F25C67D4C0B70B81E33E544F934C161A3B8F9C3A07C9C7C266950305EF1B06
+
+This image contains Mahjong Soul tile-face artwork. It is not licensed under
+this project's MIT License. Copyright and trademark rights remain with their
+respective owners. Keep it for local research/personal use and do not
+redistribute it as an MIT project asset.
